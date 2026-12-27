@@ -18,13 +18,13 @@ Add au-zig as a dependency:
 For Zig 0.18.0-dev:
 
 ```bash
-zig fetch --save git+https://github.com/szkkng/au-zig
+zig fetch --save git+https://github.com/kentaro-tools/au-zig
 ```
 
 For Zig 0.17.x:
 
 ```bash
-zig fetch --save git+https://github.com/szkkng/au-zig#zig-0.17.x
+zig fetch --save git+https://github.com/kentaro-tools/au-zig#zig-0.17.x
 ```
 
 Import the `au_zig` module in your `build.zig` and link AudioToolbox:
